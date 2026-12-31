@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cameratweaks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "BackgroundRendererMixin",
+    "CameraMixin",
+    "ClientMixin",
+    "EntityMixin",
+    "HeldItemRendererMixin",
+    "KeyboardMixin",
+    "LightmapTextureManagerMixin",
+    "MouseMixin",
+    "OptionListWidgetMixin",
+    "OptionListWidgetMixin$GroupSeparatorEntryMixin",
+    "PacketHandlerMixin",
+    "RendererMixin",
+    "YACLScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

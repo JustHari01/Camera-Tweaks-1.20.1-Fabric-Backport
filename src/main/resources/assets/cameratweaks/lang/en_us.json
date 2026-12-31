@@ -1,0 +1,78 @@
+{
+  "category.cameratweaks.cameratweaks": "Camera Tweaks",
+
+  "cameratweaks.options.general": "General",
+  "cameratweaks.options.thirdperson": "Third Person",
+  "cameratweaks.options.new": "Add new",
+
+  "key.cameratweaks.freecam": "Freecam",
+  "cameratweaks.freecam.on": "Freecam toggled on",
+  "cameratweaks.freecam.off": "Freecam toggled off",
+  "cameratweaks.freecam.speed": "%s m/s",
+
+  "key.cameratweaks.freecam.movement": "Toggle Freecam/Player Movement",
+  "cameratweaks.freecam.movement.on": "Controlling player",
+  "cameratweaks.freecam.movement.off": "Controlling camera",
+
+  "key.cameratweaks.freecam.save": "Save freecam position (+ Number)",
+  "cameratweaks.freecam.camera.unknown": "Camera slot %s is empty, Press %s + %s to save your current freecam position",
+  "cameratweaks.freecam.camera.incorrect_dimension": "Camera %s is in %s.",
+  "cameratweaks.freecam.camera.saved": "Saved camera %s.",
+  "cameratweaks.freecam.camera.removed": "Removed camera %s.",
+
+  "cameratweaks.options.freecam_save_behaviour": "Use Alternate Freecam Keymap",
+  "cameratweaks.options.freecam_save_behaviour.description": "This setting rebinds the save freecam button to delete or place at the players position when that slot is active and creates a new freecam when trying to load a empty slot.",
+
+  "cameratweaks.options.zoomAnimation": "Zoom Animation",
+  "cameratweaks.options.zoomAnimation.description": "Do some fancy zoom interpolation to make zooming very smooth.",
+
+  "cameratweaks.options.fullbright": "Fullbright",
+  "cameratweaks.options.fullbright.description": "Makes everything bright, regardless of light level.",
+  "key.cameratweaks.fullbright": "Fullbright",
+  "cameratweaks.fullbright.on": "Enabled fullbright",
+  "cameratweaks.fullbright.off": "Disabled fullbright",
+
+  "key.cameratweaks.zoom": "Zoom",
+  "cameratweaks.zoom.set": "x%s",
+
+  "cameratweaks.options.disableFog": "Disable Fog",
+  "cameratweaks.options.disableFog.description": "Disable terrain fog allowing you to see further.",
+
+  "key.cameratweaks.thirdPersonModifier": "Third Person Distance Modifier",
+  "cameratweaks.thirdperson.distance": "Third person distance: %s blocks",
+
+  "key.cameratweaks.freelook": "Freelook",
+  "key.cameratweaks.freelook.hold": "Freelook (Hold)",
+  "cameratweaks.freelook.on": "Freelooking",
+  "cameratweaks.freelook.off": "Stopped freelooking",
+
+  "cameratweaks.options.thirdperson.back": "Vanilla Back",
+  "cameratweaks.options.thirdperson.front": "Vanilla Front",
+  "cameratweaks.options.thirdperson.custom": "Custom Third Person %s",
+
+  "cameratweaks.options.thirdperson.key": "Keybind",
+  "cameratweaks.options.thirdperson.key.description": "The key used to trigger this",
+
+  "cameratweaks.options.thirdperson.x": "Distance",
+  "cameratweaks.options.thirdperson.x.description": "The camera's X offset",
+  "cameratweaks.options.thirdperson.y": "Vertical Offset",
+  "cameratweaks.options.thirdperson.y.description": "The camera's Y offset",
+  "cameratweaks.options.thirdperson.z": "Horizontal Offset",
+  "cameratweaks.options.thirdperson.z.description": "The camera's Z offset",
+
+  "cameratweaks.options.thirdperson.pitch": "Pitch",
+  "cameratweaks.options.thirdperson.pitch.description": "The camera's vertical rotation offset",
+  "cameratweaks.options.thirdperson.yaw": "Yaw",
+  "cameratweaks.options.thirdperson.yaw.description": "The camera's horizontal rotation offset",
+
+  "cameratweaks.options.thirdperson.fov": "Field of View",
+  "cameratweaks.options.thirdperson.fov.description": "The camera's fov in degrees",
+
+  "cameratweaks.options.thirdperson.rotatePlayer": "Rotate player with camera",
+  "cameratweaks.options.thirdperson.rotatePlayer.description": "If the player should rotate with the camera, this will probably trigger anticheat plugins on servers.",
+  "cameratweaks.options.thirdperson.invert": "Invert",
+  "cameratweaks.options.thirdperson.invert.description": "If the camera should be looking at the players face",
+  "cameratweaks.options.thirdperson.collision": "Collision",
+  "cameratweaks.options.thirdperson.collision.description": "If the camera should collide with blocks\nWARNING: Some things may not be visible because of smartcull"
+
+}
